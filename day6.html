@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*
+        units
+        absolute units
+        px,cm,mm,inch
+
+        relative units
+        %,-it is always depends on parent
+        vw and vh(viewpoint width and viewpoint height) --it depends on viewpoint
+
+        
+        .container{
+            background: blue;
+            width: 50%;
+        }
+        p{
+            width: 50%;
+            background: yellow;
+        } 
+            /*<div class="container">
+        hi this pavani hi this is pavani hi this is pavani hi this is pavani hi this is pavani hi this is pavani hi this is pavani
+        <p> hi this is pavani </p>
+    </div>
+    
+         flex is a one dimentional layout model this used to create different layouts
+         1.flex container or flex parent properties
+
+
+         2.
+         */
+         .flexcontainer{
+            display: flex;
+           /* flex-direction: row-reverse;
+            justify-content: center;
+            justify-content: flex-end;
+            justify-content: flex-start;
+            justify-content: space-evenly;
+            justify-content: space-around;*/
+            justify-content: space-between;
+            height: 100vh;
+           /* align-items: center;
+            align-items: flex-start;
+            align-items: flex-end;*/
+            flex-wrap: wrap;
+            align-content: center;
+            align-content: flex-start;
+            align-content: flex-end;
+            align-content: space-between;
+            align-content: space-around;
+            align-content: space-evenly;
+            gap: 20px;
+
+         }
+         .child{
+            background: lightgreen;
+            padding: 10px;
+            margin: 10px;
+           /* width: 20%;
+            text-align: center;*/
+         }
+    </style>
+</head>
+<body>
+    <div class="flexcontainer">
+        <div class="child">content1</div>
+        <div class="child">content2</div>
+        <div class="child">content</div>
+        <div class="child">content</div>
+        <div class="child">content</div> 
+        <div class="child">content1</div>
+        <div class="child">content2</div>
+        <div class="child">content</div>
+        <div class="child">content</div>
+        <div class="child">content</div> 
+
+    </div>
+
+    
+
+    
+</body>
+</html>
